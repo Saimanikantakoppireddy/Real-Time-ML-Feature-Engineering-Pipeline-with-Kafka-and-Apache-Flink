@@ -1,0 +1,98 @@
+# ── Sensitive / environment files ──
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+secrets/
+credentials/
+
+# ── Python bytecode & caches ──
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# ── Virtual environments ──
+.venv/
+venv/
+env/
+ENV/
+
+# ── Docker persistent data & volumes ──
+docker-data/
+docker-volumes/
+*.tar
+*.tar.gz
+
+# ── Kafka / Zookeeper / Flink data (generated at runtime) ──
+kafka-data/
+kafka-logs/
+zookeeper-data/
+flink-checkpoints/
+flink-savepoints/
+flink-recovery/
+flink-ha/
+
+# ── OS-generated files ──
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+ehthumbs_vista.db
+$RECYCLE.BIN/
+*.lnk
+
+# ── Editor / IDE configs ──
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# ── Logs & temp files ──
+*.log
+logs/
+tmp/
+temp/
+
+# ── Jupyter notebooks checkpoints ──
+.ipynb_checkpoints/
+
+# ── Node (in case any JS tooling is added) ──
+node_modules/
+package-lock.json
+yarn.lock
+
+# ── Misc ──
+*.bak
+*.orig
+*.rej
+*.pid
+*.seed
+*.db
+*.sqlite3
